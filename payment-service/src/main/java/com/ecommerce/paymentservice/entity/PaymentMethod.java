@@ -1,4 +1,9 @@
 package com.ecommerce.paymentservice.entity;
 
-public class PaymentMethod {
+public enum PaymentMethod {
+    CARD,
+    UPI,
+    COD,
+    NET_BANKING,
+    WALLET
 }
