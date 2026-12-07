@@ -1,4 +1,4 @@
-package entity;
+package com.ecommerce.productservice.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

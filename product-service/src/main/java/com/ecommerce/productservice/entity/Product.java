@@ -1,4 +1,4 @@
-package entity;
+package com.ecommerce.productservice.entity;
 
 
 import jakarta.persistence.*;
@@ -14,6 +14,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
+@Entity
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
