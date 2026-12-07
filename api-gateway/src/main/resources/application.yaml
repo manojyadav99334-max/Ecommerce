@@ -1,7 +1,9 @@
+server:
+  port: 8084
+
 spring:
   application:
     name: api-gateway
-
   cloud:
     gateway:
       discovery:
@@ -12,17 +14,27 @@ spring:
         - id: user-service
           uri: lb://user-service
           predicates:
-            - Path=/user/**
+            - Path=/api/users/**
           filters:
             - CustomRouteFilter
 
-app:
-  jwt:
-    secret: "MySuperSecretKeyForJwtToken123456"
-    expiration-ms: 86400000
+        - id: order-service
+          uri: lb://order-service
+          predicates:
+            - Path=/api/order/**
 
-server:
-  port: 8084
+        - id: inventory-service
+          uri: lb://inventory-service
+          predicates:
+            - Path=/api/inventory/**
+
+jwt:
+  secret: "MySuperSecretKeyForJwtToken123456"
+  expiration-ms: 86400000
+
 eureka:
   client:
-
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
