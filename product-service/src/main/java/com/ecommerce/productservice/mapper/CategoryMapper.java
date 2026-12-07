@@ -1,8 +1,10 @@
 package com.ecommerce.productservice.mapper;
 
 import com.ecommerce.productservice.dto.CategoryDto;
-import entity.Category;
+import com.ecommerce.productservice.entity.Category;
+import org.springframework.context.annotation.Configuration;
 
+@Configuration
 public class CategoryMapper {
     public CategoryDto toDto(Category category)
     {

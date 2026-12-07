@@ -1,6 +1,6 @@
 package com.ecommerce.productservice.repository;
 
-import entity.Category;
+import com.ecommerce.productservice.entity.Category;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

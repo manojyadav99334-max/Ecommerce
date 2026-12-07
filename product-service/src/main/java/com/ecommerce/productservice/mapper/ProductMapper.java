@@ -1,9 +1,11 @@
 package com.ecommerce.productservice.mapper;
 
 import com.ecommerce.productservice.dto.ProductDto;
-import entity.Category;
-import entity.Product;
+import com.ecommerce.productservice.entity.Category;
+import com.ecommerce.productservice.entity.Product;
+import org.springframework.context.annotation.Configuration;
 
+@Configuration
 public class ProductMapper {
     public ProductDto toDto(Product product)
     {

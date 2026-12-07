@@ -3,7 +3,7 @@ package com.ecommerce.productservice.service;
 import com.ecommerce.productservice.dto.CategoryDto;
 import com.ecommerce.productservice.mapper.CategoryMapper;
 import com.ecommerce.productservice.repository.CategoryRepository;
-import entity.Category;
+import com.ecommerce.productservice.entity.Category;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
